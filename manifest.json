@@ -1,0 +1,12 @@
+{
+    "display_name": "File Format Wrapper",
+    "loading_order": 1,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "",
+    "author": "코딩의 신",
+    "version": "1.0.0",
+    "description": "첨부된 텍스트 파일을 파일명과 함께 코드블럭(Markdown)으로 깔끔하게 포매팅하여 보냅니다.",
+    "auto_update": false
+}
